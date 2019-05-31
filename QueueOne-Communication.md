@@ -14,3 +14,22 @@ and Communication message types are classified as,
     * Data
     * Other
 
+Communications are made from the platform on various scenarios like,
+
+    * queueone-user-walkin-welcome-sms : SMS Comms : SMS will be sent to user added as Walk-In 
+    * queueone-user-join-in-queue : Push Notification Comms :  
+    * queueone-user-leves-from-queue : Push Notification Comms :
+    * queueone-user-checked-in-queue : Push Notification Comms :
+    * queueone-user-noticed-for-queue : Push Notification Comms :
+    * queueone-user-waittime-proposal-accepted : Push Notification Comms :
+    * queueone-user-waittime-proposal-rejected : Push Notification Comms :
+    * queueone-user-marked-no-show-queue : Push Notification Comms :
+    * queueone-user-exited-by-provider : Push Notification Comms :
+    * queueone-user-queue-stopped-for-break : Push Notification Comms :
+    * queueone-user-queue-resumed-from-break : Push Notification Comms :
+    * queueone-user-queue-position-changed : Push Notification Comms :
+    * queue_stopped : Topic Notification Comms :
+    * queue_paused : Topic Notification Comms :
+    * queue_started : Topic Notification Comms :
+    * queue_resumed : Topic Notification Comms :
+
