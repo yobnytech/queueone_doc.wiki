@@ -35,20 +35,3 @@ Communications are made from the platform on various scenarios like,
 |  15 | queue_started                              |   Queue   	| TOPIC	|   	|   	|
 |  16 | queue_resumed                              |   Queue   	| TOPIC	|   	|   	|
 
-1. **queueone-user-walkin-welcome-sms** : SMS Communication will be sent to the user when they are added as Walk-In to the Queue.
-2. **queueone-user-join-in-queue** : Push Notification Comms :  
-3. **queueone-user-leves-from-queue** : Push Notification Comms :
-4. **queueone-user-checked-in-queue** : Push Notification Comms :
-5. **queueone-user-noticed-for-queue** : Push Notification Comms :
-6. **queueone-user-waittime-proposal-accepted** : Push Notification Comms :
-7. **queueone-user-waittime-proposal-rejected** : Push Notification Comms :
-8. **queueone-user-marked-no-show-queue** : Push Notification Comms :
-9. **queueone-user-exited-by-provider** : Push Notification Comms :
-10. **queueone-user-queue-stopped-for-break** : Push Notification Comms :
-11. **queueone-user-queue-resumed-from-break** : Push Notification Comms :
-12. **queueone-user-queue-position-changed** : Push Notification Comms :
-13. **queue_stopped** : Topic Notification Comms :
-14. **queue_paused** : Topic Notification Comms :
-15. **queue_started** : Topic Notification Comms :
-16. **queue_resumed** : Topic Notification Comms :
-
