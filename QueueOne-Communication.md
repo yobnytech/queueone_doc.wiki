@@ -15,8 +15,10 @@ and Communication message types are classified as,
     * Other
 
 Communications are made from the platform on various scenarios like,
+    * **queueone-user-walkin-welcome-sms** 
+         * SMS Communication 
+         * SMS will be sent to the user when they are added as Walk-In to the Queue. 
 
-    * queueone-user-walkin-welcome-sms : ### SMS Comms : SMS will be sent to user added as Walk-In 
     * queueone-user-join-in-queue : Push Notification Comms :  
     * queueone-user-leves-from-queue : Push Notification Comms :
     * queueone-user-checked-in-queue : Push Notification Comms :
