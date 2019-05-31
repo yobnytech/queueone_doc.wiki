@@ -16,11 +16,20 @@ and Communication message types are classified as,
 
 Communications are made from the platform on various scenarios like,
 
-|   	|   	|   	|   	|   	|
-|---	|---	|---	|---	|---	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
+| Sno |               Intent                       | Scope      |   	|   	|   	|
+|-----|--------------------------------------------|-------     |---	|---	|---	|
+|  1  | queueone-user-walkin-welcome-sms           |   	        |   	|   	|   	|
+|  2  | queueone-user-join-in-queue                |   	        |   	|   	|   	|
+|  3  | queueone-user-leves-from-queue             |      	|   	|   	|   	|
+|  4  | queueone-user-checked-in-queue             |      	|   	|   	|   	||  1  
+|  5  | queueone-user-noticed-for-queue            |      	|   	|   	|   	|
+|  6  | queueone-user-waittime-proposal-accepted   |      	|   	|   	|   	|
+|  7  | queueone-user-waittime-proposal-rejected   |      	|   	|   	|   	|
+|  8  | queueone-user-marked-no-show-queue         |      	|   	|   	|   	|
+|  9  | queueone-user-exited-by-provider           |      	|   	|   	|   	|
+|  10 | queueone-user-queue-stopped-for-break      |      	|   	|   	|   	|
+|  11 | queueone-user-queue-resumed-from-break     |      	|   	|   	|   	|
+|  12 | queueone-user-queue-position-changed       |      	|   	|   	|   	|
 
 1. **queueone-user-walkin-welcome-sms** : SMS Communication will be sent to the user when they are added as Walk-In to the Queue.
 2. **queueone-user-join-in-queue** : Push Notification Comms :  
