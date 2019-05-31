@@ -4,9 +4,9 @@ QueueOne Makes Cloud Notification, SMS and Email communication to users/customer
 
 Each Customer joining in the platform will be communicated via Cloud Notifications with or without SMS and Email communication. Communications types are classified as,
 
-    * **User Subscription to Queue** : 
-    * **User Transaction related to Queue** :
-    * **User specific** :
+    * User Subscription to Queue
+    * User Transaction related to Queue
+    * User specific
 
 and Communication message types are classified as,
 
