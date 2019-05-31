@@ -16,20 +16,24 @@ and Communication message types are classified as,
 
 Communications are made from the platform on various scenarios like,
 
-| Sno |               Intent                       | Scope      |   	|   	|   	|
-|-----|--------------------------------------------|-------     |---	|---	|---	|
-|  1  | queueone-user-walkin-welcome-sms           |   	        |   	|   	|   	|
-|  2  | queueone-user-join-in-queue                |   	        |   	|   	|   	|
-|  3  | queueone-user-leves-from-queue             |      	|   	|   	|   	|
-|  4  | queueone-user-checked-in-queue             |      	|   	|   	|   	||  1  
-|  5  | queueone-user-noticed-for-queue            |      	|   	|   	|   	|
-|  6  | queueone-user-waittime-proposal-accepted   |      	|   	|   	|   	|
-|  7  | queueone-user-waittime-proposal-rejected   |      	|   	|   	|   	|
-|  8  | queueone-user-marked-no-show-queue         |      	|   	|   	|   	|
-|  9  | queueone-user-exited-by-provider           |      	|   	|   	|   	|
-|  10 | queueone-user-queue-stopped-for-break      |      	|   	|   	|   	|
-|  11 | queueone-user-queue-resumed-from-break     |      	|   	|   	|   	|
-|  12 | queueone-user-queue-position-changed       |      	|   	|   	|   	|
+| Sno |               Intent                       |   Scope    |   	|   	|   	|
+|-----|--------------------------------------------|------------|---	|---	|---	|
+|  1  | queueone-user-walkin-welcome-sms           |   User     |   	|   	|   	|
+|  2  | queueone-user-join-in-queue                |   User     |   	|   	|   	|
+|  3  | queueone-user-leves-from-queue             |   User     |   	|   	|   	|
+|  4  | queueone-user-checked-in-queue             |   User     |   	|   	|   	|  
+|  5  | queueone-user-noticed-for-queue            |   User     |   	|   	|   	|
+|  6  | queueone-user-waittime-proposal-accepted   |   User     |   	|   	|   	|
+|  7  | queueone-user-waittime-proposal-rejected   |   User     |   	|   	|   	|
+|  8  | queueone-user-marked-no-show-queue         |   User     |   	|   	|   	|
+|  9  | queueone-user-exited-by-provider           |   User     |   	|   	|   	|
+|  10 | queueone-user-queue-stopped-for-break      |   User     |   	|   	|   	|
+|  11 | queueone-user-queue-resumed-from-break     |   User     |   	|   	|   	|
+|  12 | queueone-user-queue-position-changed       |   User     |   	|   	|   	|
+|  13 | queue_stopped                              |   Queue   	|   	|   	|   	|
+|  14 | queue_paused                               |   Queue   	|   	|   	|   	|
+|  15 | queue_started                              |   Queue   	|   	|   	|   	|
+|  16 | queue_resumed                              |   Queue   	|   	|   	|   	|
 
 1. **queueone-user-walkin-welcome-sms** : SMS Communication will be sent to the user when they are added as Walk-In to the Queue.
 2. **queueone-user-join-in-queue** : Push Notification Comms :  
