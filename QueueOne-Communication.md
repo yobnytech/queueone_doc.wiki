@@ -1,0 +1,8 @@
+QueueOne Makes Cloud Notification, SMS and Email communication to users/customers and partners on various events occur within the platform. Real-time communication is a key differentiator and important USP (Unique Selling Proposition) of QueueOne. To make the communication process simpler and easy to achieve created helper components with the platform which simplifies the implementation. 
+
+**End-User / Customer Communication Scenarios ** 
+
+Each Customer joining in the platform will be communicated via Cloud Notifications with or Without SMS and Email communication. Communications are classified as 
+* a) User Subscription to Queue 
+* b) User Transaction related to Queue 
+* c) User specific 
